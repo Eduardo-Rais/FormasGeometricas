@@ -1,0 +1,4 @@
+Circulo 16
+Quadrado 4
+Triangulo 10 5 7 8
+Quadrado 5
